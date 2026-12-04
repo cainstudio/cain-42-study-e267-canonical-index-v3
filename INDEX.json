@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e267-canonical-index-v3-2026-11-25",
+  "seal": "OMEGA-000000222",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T13:22:45Z",
+  "sealed_merkle_root": "0ce7583bd7fa718312c7a344cdae97e425d88844805389a931775ac6b120700f",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

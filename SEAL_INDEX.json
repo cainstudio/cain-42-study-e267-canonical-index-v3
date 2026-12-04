@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e267-canonical-index-v3-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e267-canonical-index-v3-2026-11-25/",
+   "decision_id": "fd_ea22d2b43e384ef2a623c16d",
+   "ip_flagged": 0,
+   "merkle_root": "0ce7583bd7fa718312c7a344cdae97e425d88844805389a931775ac6b120700f",
+   "seal_label": "OMEGA-000000222",
+   "seal_number": 222,
+   "sealed_at": "2026-11-25T13:22:45Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e267_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e267.verify.v1\", \"checks\": 12, \"passed\": 12, \"failed\": [], \"totals\": {\"evolutions\": 26, \"seals\": 24, \"allowed\": 24, \"supported_hypotheses\": 8"
+  }
+ }
+}
